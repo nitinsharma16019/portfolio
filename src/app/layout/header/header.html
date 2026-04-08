@@ -1,0 +1,32 @@
+<nav class="navbar navbar-expand-md fixed-top" [class.scrolled]="isScrolled">
+  <div class="container">
+    
+    <a class="navbar-brand d-flex align-items-center gap-2" routerLink="/">
+      <div class="brand-logo">N</div>
+      <span class="fw-bold fs-6 tracking-tight">Nitin Sharma</span>
+    </a>
+
+    <div class="nav-pill-container d-none d-md-flex">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/experience" routerLinkActive="active">Experience</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/projects" routerLinkActive="active">Projects</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/blogs" routerLinkActive="active">Blogs</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/contact" routerLinkActive="active">Contact</a>
+        </li>
+      </ul>
+    </div>
+
+    <button class="btn-resume shadow-sm">Download Resume</button>
+
+  </div>
+</nav>

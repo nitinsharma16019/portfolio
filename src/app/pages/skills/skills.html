@@ -1,0 +1,13 @@
+<section class="container skills-section mt-5">
+  <div class="container">
+    <h2 class="section-title">Technical Expertise</h2>
+    <div class="skills-grid">
+      <div class="skill-box" *ngFor="let cat of skillCategories">
+        <h3>{{ cat.name }}</h3>
+        <div class="skill-list">
+          <span class="skill-tag" *ngFor="let s of cat.skills">{{ s }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
